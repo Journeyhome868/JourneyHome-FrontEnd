@@ -447,7 +447,7 @@ function seed(): Db {
     {
       id: "admin-1",
       name: "Operations Admin",
-      email: "admin@journeyhome.ng",
+      email: "admin@journeyhomeng.com",
       role: "super_admin",
       isSuperAdmin: true,
       createdAt: daysAgo(400),
@@ -455,7 +455,7 @@ function seed(): Db {
     {
       id: "admin-2",
       name: "Finance Admin",
-      email: "finance@journeyhome.ng",
+      email: "finance@journeyhomeng.com",
       role: "admin",
       isSuperAdmin: false,
       createdAt: daysAgo(200),
@@ -470,7 +470,7 @@ function seed(): Db {
       actor: {
         _id: `actor_${slug}`,
         name,
-        email: `${slug.replace(/_/g, ".")}@journeyhome.ng`,
+        email: `${slug.replace(/_/g, ".")}@journeyhomeng.com`,
         role: "Admin",
       },
       action,

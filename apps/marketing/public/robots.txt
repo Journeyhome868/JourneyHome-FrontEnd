@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://journeyhome.ng/sitemap.xml
+Sitemap: https://journeyhomeng.com/sitemap.xml

@@ -6,7 +6,7 @@ export const env = createEnv({
   client: {
     VITE_API_BASE_URL: z.url().default("http://localhost:4000/api/v1"),
     VITE_APP_URL: z.url().default("http://localhost:5173"),
-    VITE_SITE_URL: z.url().default("https://journeyhome.ng"),
+    VITE_SITE_URL: z.url().default("https://journeyhomeng.com"),
   },
   runtimeEnv: import.meta.env,
   emptyStringAsUndefined: true,

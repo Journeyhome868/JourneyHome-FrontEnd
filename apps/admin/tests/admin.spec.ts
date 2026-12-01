@@ -8,7 +8,7 @@ import { expect, type Page, test } from "@playwright/test";
 
 const ADMIN = {
   id: "admin-1",
-  email: "admin@journeyhome.ng",
+  email: "admin@journeyhomeng.com",
   name: "Operations Admin",
   role: "super_admin",
   isSuperAdmin: true,

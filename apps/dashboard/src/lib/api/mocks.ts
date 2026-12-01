@@ -187,14 +187,14 @@ export async function mockRequest(
         .trim();
       const password = String(b.password || "");
       if (
-        email === "demo@journeyhome.ng" ||
+        email === "demo@journeyhomeng.com" ||
         email === "demo@journeyhome.test" ||
         password === "Password123!"
       ) {
         return {
           user: {
             id: "demo-cust-1",
-            email: email || "demo@journeyhome.ng",
+            email: email || "demo@journeyhomeng.com",
             name: "Demo Customer",
             role: "customer",
             isSuperAdmin: false,

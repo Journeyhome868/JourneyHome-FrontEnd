@@ -52,7 +52,7 @@ export function LoginForm() {
           type="email"
           label="Work email"
           autoComplete="username"
-          placeholder="you@journeyhome.ng"
+          placeholder="you@journeyhomeng.com"
           className={darkField}
         />
         <FormPasswordInput

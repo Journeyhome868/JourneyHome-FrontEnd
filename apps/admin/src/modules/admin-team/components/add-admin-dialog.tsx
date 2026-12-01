@@ -61,7 +61,7 @@ export function AddAdminDialog({
             type="email"
             label="Work email"
             autoComplete="off"
-            placeholder="name@journeyhome.ng"
+            placeholder="name@journeyhomeng.com"
           />
           <FormPasswordInput
             control={control}
